@@ -64,3 +64,7 @@ appears under the preview once the first image starts.
 - `scripts/prompt_under_preview.py`: records each image's prompt during the run.
 - `javascript/prompt_under_preview.js`: shows the prompt under the preview.
 - `style.css`: the look of the prompt box.
+
+## License
+
+Free for non-commercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). It only shows your prompts; the prompts and images you generate while using it are yours, including for commercial use. For any other commercial use of the software, open an issue titled "Commercial license request" to ask for permission.
